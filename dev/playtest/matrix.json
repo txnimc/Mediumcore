@@ -1,0 +1,47 @@
+{
+  "tiers": {
+    "quick": [
+      {
+        "targets": [
+          "26.4-fabric"
+        ],
+        "mode": "server",
+        "script": "server/smoke.txt"
+      }
+    ],
+    "servers": [
+      {
+        "targets": "all",
+        "mode": "server",
+        "script": "server/smoke.txt"
+      },
+      {
+        "targets": "all",
+        "mode": "server",
+        "script": "server/mediumcore.txt"
+      }
+    ],
+    "full": [
+      {
+        "targets": "all",
+        "mode": "server",
+        "script": "server/smoke.txt"
+      },
+      {
+        "targets": "all",
+        "mode": "server",
+        "script": "server/mediumcore.txt"
+      },
+      {
+        "targets": "all",
+        "mode": "client",
+        "script": "client/smoke.txt"
+      },
+      {
+        "targets": "all",
+        "mode": "client",
+        "script": "client/mediumcore.txt"
+      }
+    ]
+  }
+}

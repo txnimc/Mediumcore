@@ -1,0 +1,75 @@
+# Mediumcore: the game rule, losing a heart on death, an enchanted golden apple restoring it, the commands,
+# turning the rule off, and the mediumcore heart sprites.
+fail-fast off
+cmd time set 6000
+cmd weather clear
+[>=1.21.11] cmd gamerule advance_time false
+[<1.21.11] cmd gamerule doDaylightCycle false
+[>=1.21.11] cmd gamerule immediate_respawn true
+[<1.21.11] cmd gamerule doImmediateRespawn true
+cmd gamemode survival @a
+cmd tp @a 0.5 -60 0.5 -90 0
+wait 40
+
+# off: vanilla max health
+java mode false
+java max_health 20
+
+# on: the client is told, max health stays at the starting 20
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode true
+[<26.1] cmd gamerule mediumcoreMode true
+wait 10
+java mode true
+java max_health 20
+shot hearts_full
+
+# a death costs a heart (2 HP); the respawned player has full (new) health
+cmd kill @a
+wait 40
+java max_health 18
+java health 18
+java share 18
+shot hearts_after_death
+
+# a second death: 16
+cmd kill @a
+wait 40
+java max_health 16
+cmd tp @a 0.5 -60 0.5 -90 0
+
+# an enchanted golden apple restores a heart
+cmd item replace entity @a hotbar.0 with minecraft:enchanted_golden_apple
+slot 1
+wait 5
+hold use 50
+wait 60
+java max_health 18
+
+# commands: hearts, not HP
+expect hearts_query /has 9 mediumcore hearts/ mediumcore hearts @p
+cmd mediumcore removehearts @p 3
+wait 5
+java max_health 12
+cmd mediumcore addhearts @p 100
+wait 5
+java max_health 20
+cmd mediumcore removehearts @p 1
+wait 5
+java max_health 18
+
+# off again: back to vanilla 20, and on again: the stored 18 comes back
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode false
+[<26.1] cmd gamerule mediumcoreMode false
+wait 10
+java mode false
+java max_health 20
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode true
+[<26.1] cmd gamerule mediumcoreMode true
+wait 10
+java max_health 18
+
+# reset for the next run in the same world
+cmd mediumcore addhearts @p 1
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode false
+[<26.1] cmd gamerule mediumcoreMode false
+logged director_ran /\[playtest\] finished/

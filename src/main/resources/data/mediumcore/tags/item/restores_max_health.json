@@ -1,5 +1,5 @@
 {
-  "__comment": "all the items that, when consumed, restore the max health in mediumcore.",
+  "replace": false,
   "values": [
     "minecraft:enchanted_golden_apple"
   ]

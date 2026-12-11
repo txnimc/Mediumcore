@@ -1,17 +1,12 @@
 {
   "required": true,
-  "package": "com.github.alexmodguy.mediumcore.mixins",
+  "minVersion": "0.8",
+  "package": "ol1v3.mediumcore.mixin",
   "compatibilityLevel": "JAVA_17",
-  "mixins": [
-    "DedicatedServerPropertiesMixin",
-    "ItemMixin"
-  ],
+  "mixins": [],
+  "client": [],
+  "server": [],
   "injectors": {
     "defaultRequire": 1
-  },
-  "client": [
-    "GuiMixin",
-    "client.CreateWorldScreenMixin",
-    "client.SelectedGameModeMixin"
-  ]
+  }
 }

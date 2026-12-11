@@ -1,0 +1,6 @@
+[
+  {"regex": "\\bIdentifier\\b", "to": "ResourceLocation", "when": "<1.21.11"},
+  {"from": "ResourceLocation.fromNamespaceAndPath(", "to": "new ResourceLocation(", "when": "<1.21"},
+  {"from": "import net.minecraft.commands.arguments.IntegerArgument;", "to": "import com.mojang.brigadier.arguments.IntegerArgumentType;", "when": "<26.4"},
+  {"regex": "\\bIntegerArgument\\.", "to": "IntegerArgumentType.", "when": "<26.4"}
+]

@@ -1,0 +1,12 @@
+# Dedicated server: the game rule exists and can be switched, the command is registered.
+cmd forceload add 0 0
+[>=26.1] expect rule_off /false/ gamerule mediumcore:mediumcore_mode
+[<26.1] expect rule_off /false/ gamerule mediumcoreMode
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode true
+[<26.1] cmd gamerule mediumcoreMode true
+[>=26.1] expect rule_on /true/ gamerule mediumcore:mediumcore_mode
+[<26.1] expect rule_on /true/ gamerule mediumcoreMode
+[>=26.1] cmd gamerule mediumcore:mediumcore_mode false
+[<26.1] cmd gamerule mediumcoreMode false
+expect command /mediumcore/ help mediumcore
+logged server_started /Starting minecraft server version/

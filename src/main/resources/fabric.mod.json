@@ -1,37 +1,24 @@
 {
-	"schemaVersion": 1,
-	"id": "mediumcore",
-	"version": "${version}",
-	"name": "mediumcore",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/mediumcore/textures/mod_logo.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.github.alexmodguy.mediumcore.Mediumcore"
-		],
-		"client": [
-			"com.github.alexmodguy.mediumcore.Mediumcore"
-		]
-	},
-	"mixins": [
-		"mediumcore.mixins.json"
-	],
-	"depends": {
-		"fabricloader": ">=0.15.11",
-		"minecraft": "${mc}",
-		"fabric-api": "*"
-	},
-	"suggests": {
-		"another-mod": "*"
-	},
-	"accessWidener": "mediumcore.accesswidener"
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "${description}",
+  "authors": ["${author}"],
+  "contact": { "homepage": "${homepage}" },
+  "license": "${license}",
+  "icon": "assets/mediumcore/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["ol1v3.mediumcore.platform.fabric.FabricEntry"],
+    "client": ["ol1v3.mediumcore.platform.fabric.FabricClientEntry"]
+  },
+  "mixins": ["mediumcore.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${fabric_loader}",
+    "minecraft": "${mc_range}",
+    "java": ">=${java}",
+    "txnilib": ">=2.1.0",
+    "fabric-api": "*"
+  }
 }

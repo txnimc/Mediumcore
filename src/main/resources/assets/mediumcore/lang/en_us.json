@@ -1,6 +1,8 @@
 {
-  "selectWorld.gameMode.hardcore": "§cHardcore§r",
+  "mediumcore.name": "Mediumcore Gamemode",
   "selectWorld.gameMode.mediumcore": "§eMediumcore§r",
   "selectWorld.gameMode.mediumcore.info": "Survival mode with max health that decreases with every life lost.",
-  "gamerule.mediumcoreMode": "Mediumcore Mode"
+  "gamerule.mediumcoreMode": "Mediumcore Mode",
+  "gamerule.mediumcore.mediumcore_mode": "Mediumcore Mode",
+  "tooltip.mediumcore.restores_max_health": "❤ Restores Max Health"
 }
