@@ -17,7 +17,7 @@ Requires [TxniLib](https://modrinth.com/mod/txnilib) (and Fabric API on Fabric).
 
 | Minecraft | Loaders |
 |---|---|
-| 26.4 | Fabric, NeoForge |
+| 26.4.1 | Fabric, NeoForge |
 | 26.1.2 | Fabric, NeoForge |
 | 1.21.1 | Fabric, NeoForge |
 | 1.20.1 | Fabric, Forge |
@@ -29,5 +29,5 @@ are downloaded as needed). `dev/playtest/README.md` has the automated playtests.
 
 ```
 ./gradlew dist          # all jars into dist/
-./gradlew :26.4-fabric:runClient
+./gradlew :26.4.1-fabric:runClient
 ```

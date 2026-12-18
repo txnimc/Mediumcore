@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.0.1
+
+- Updated to 26.4.1
+
 ## 2.0.0
 
 - Modernize on new template: Fabric and NeoForge for 26.4, 26.1.2 and 1.21.1, Fabric and Forge for 1.20.1
